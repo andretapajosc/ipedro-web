@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#842534">
+<meta name="description" content="Receitas do Ipedro para planejar o cardápio da semana.">
+<title>Ipedro — Cardápio da semana</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#" aria-label="Ipedro, início">Ipedro<span>.</span></a>
+  <div class="actions"><button id="share" type="button">Compartilhar</button><button id="install" type="button" class="primary">Instalar</button></div>
+</header>
+<main id="main">
+  <section id="catalog">
+    <div class="hero">
+      <div><h1>Seu cardápio<br>da semana</h1><p>Escolha um dia e encontre o prato e o acompanhamento.</p></div>
+      <img src="./photos/penne-tomate.jpg" alt="" width="250" height="250">
+    </div>
+    <div class="catalog-tools">
+      <label for="recipe-search">Buscar receita ou ingrediente</label>
+      <div class="search-row">
+        <input id="recipe-search" type="search" placeholder="Ex. frango ou abobrinha" autocomplete="off">
+        <button id="favorite-filter" type="button" aria-pressed="false">Favoritos</button>
+      </div>
+      <p id="search-status" role="status" hidden></p>
+    </div>
+    <nav id="days" aria-label="Dias do cardápio"></nav>
+    <section aria-labelledby="day-title">
+      <div class="day-head"><h2 id="day-title">Receitas da semana</h2><span id="today"></span></div>
+      <p id="loading" role="status">Carregando receitas…</p>
+      <div id="recipes"></div>
+    </section>
+  </section>
+  <section id="detail" hidden></section>
+</main>
+<dialog id="install-guide" aria-labelledby="install-title">
+  <h2 id="install-title">Adicionar à tela inicial</h2>
+  <p><strong>iPhone:</strong> abra este link no Safari, toque em Compartilhar e escolha Adicionar à Tela de Início.</p>
+  <p><strong>Android:</strong> no Chrome, abra o menu e toque em Instalar app ou Adicionar à tela inicial.</p>
+  <p>Você também pode usar o Ipedro diretamente no navegador.</p>
+  <form method="dialog"><button class="primary">Entendi</button></form>
+</dialog>
+<p class="notice" id="notice" role="status" hidden></p>
+<footer>Ipedro <span id="offline-state"></span></footer>
+</body>
+</html>
