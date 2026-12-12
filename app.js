@@ -14,6 +14,8 @@ const detail = document.querySelector("#detail");
 const recipesTarget = document.querySelector("#recipes");
 const loading = document.querySelector("#loading");
 const nav = document.querySelector("#days");
+const choicesLink = document.querySelector("#choices-link");
+const choicesCount = document.querySelector("#choices-count");
 const today = days.slice(0, 5)[new Date().getDay() - 1]?.[0];
 const choiceKey = "ipedro-choices-v1";
 let choices = new Map();
@@ -28,6 +30,8 @@ try {
 } catch (_) {}
 let onlyFavorites = false;
 let currentDay = days.find(day => day[0] === today) ?? days[0];
+let hasBrowsed = false;
+let browseScroll = 0;
 const normalize = text => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 let recipes = [];
 let byId = new Map();
@@ -51,6 +55,7 @@ function photo(recipe, description = "") {
 }
 
 function card(recipe) {
+  const container = element("div", "", "recipe-card");
   const link = element("a", "", "recipe");
   link.href = "#receita/" + encodeURIComponent(recipe.id);
   if (recipe.photo) {
@@ -63,7 +68,29 @@ function card(recipe) {
   const text = element("div");
   text.append(element("strong", recipe.title), element("small", `Cerca de ${recipe.minutes} min`));
   link.append(text);
-  return link;
+  container.append(link, choiceButton(recipe, true));
+  return container;
+}
+
+function choiceButton(recipe, compact = false) {
+  const button = element("button", "", compact ? "card-choice" : "primary");
+  button.type = "button";
+  function refresh() {
+    const selected = choices.has(recipe.id);
+    button.textContent = selected ? "Retirar das escolhas" : compact ? "Escolher" : "Escolher este prato";
+    if (compact) {
+      button.classList.toggle("is-chosen", selected);
+      button.setAttribute("aria-label", `${button.textContent}: ${recipe.title}`);
+    }
+  }
+  button.addEventListener("click", () => {
+    const removed = choices.delete(recipe.id);
+    if (!removed) choices.set(recipe.id, recipe.servings ?? 4);
+    refresh();
+    saveChoices(removed ? `${recipe.title} saiu das escolhas.` : `${recipe.title} entrou nas escolhas.`);
+  });
+  refresh();
+  return button;
 }
 
 function group(title, list) {
@@ -77,6 +104,7 @@ function group(title, list) {
 function showDay(day) {
   const [key, label, category] = day;
   currentDay = day;
+  hasBrowsed = true;
   const terms = normalize(search.value).split(/\s+/).filter(Boolean);
   const filtering = onlyFavorites || terms.length > 0;
   detail.hidden = true;
@@ -114,9 +142,8 @@ function showRecipe(recipe) {
   catalog.hidden = true;
   detail.hidden = false;
   document.title = `${recipe.title} — Ipedro`;
-  const filtering = onlyFavorites || Boolean(normalize(search.value));
-  const back = element("a", filtering ? "Voltar aos resultados" : "Voltar ao cardápio do dia", "back");
-  back.href = filtering ? "#resultados" : "#dia/" + recipe.day;
+  const back = element("a", "Continuar escolhendo", "back");
+  back.href = hasBrowsed ? "#resultados" : "#dia/" + recipe.day;
   const title = element("h1", recipe.title);
   title.tabIndex = -1;
   const head = element("div", "", "detail-head");
@@ -142,22 +169,8 @@ function showRecipe(recipe) {
     }
   });
   refreshFavorite();
-  const choose = element("button", "", "primary");
-  choose.type = "button";
-  const refreshChoice = () => {
-    const selected = choices.has(recipe.id);
-    choose.textContent = selected ? "Retirar das minhas escolhas" : "Escolher este prato";
-    choose.setAttribute("aria-pressed", String(selected));
-  };
-  choose.addEventListener("click", () => {
-    if (!choices.delete(recipe.id)) choices.set(recipe.id, recipe.servings ?? 4);
-    saveChoices();
-    refreshChoice();
-    notify(choices.has(recipe.id) ? "Prato incluído nas suas escolhas." : "Prato retirado das suas escolhas.");
-  });
-  refreshChoice();
   const actions = element("div", "", "recipe-actions");
-  actions.append(choose, favorite);
+  actions.append(choiceButton(recipe), favorite);
   text.append(actions);
   head.append(text);
   if (recipe.photo) head.append(photo(recipe, `Imagem ilustrativa de ${recipe.title}`));
@@ -178,8 +191,16 @@ function showRecipe(recipe) {
   title.focus({preventScroll: true});
 }
 
-function saveChoices() {
-  try { localStorage.setItem(choiceKey, encodeChoices(choices)); }
+function refreshChoicesCount() {
+  choicesCount.textContent = `(${number.format(choices.size)})`;
+}
+
+function saveChoices(message) {
+  refreshChoicesCount();
+  try {
+    localStorage.setItem(choiceKey, encodeChoices(choices));
+    if (message) notify(message);
+  }
   catch (_) { notify("As escolhas ficam disponíveis até você fechar esta página."); }
 }
 
@@ -187,14 +208,16 @@ function showChoices(entries, received = false) {
   catalog.hidden = true;
   detail.hidden = false;
   document.title = received ? "Lista de compras — Ipedro" : "Minhas escolhas — Ipedro";
-  const back = element("a", "Voltar ao cardápio", "back");
-  back.href = "#dia/" + currentDay[0];
+  const back = element("a", received ? "Voltar ao cardápio" : "Continuar escolhendo", "back");
+  back.href = received ? "#dia/" + currentDay[0] : "#resultados";
   const title = element("h1", received ? "Lista de compras recebida" : "Minhas escolhas");
+  title.tabIndex = -1;
   const body = element("div", "", "detail-body");
   detail.replaceChildren(back, title, body);
+  title.focus({preventScroll: true});
   if (!entries.size) {
     body.append(element("p", received ? "Este link não contém receitas reconhecidas." :
-      "Abra uma receita e toque em Escolher este prato para montar sua lista."));
+      "Toque em Escolher em um prato do cardápio para montar seu pedido."));
     return;
   }
   const picked = element("ul", "", "picked");
@@ -225,7 +248,7 @@ function showChoices(entries, received = false) {
       remove.setAttribute("aria-label", `Retirar ${recipe.title}`);
       remove.addEventListener("click", () => {
         choices.delete(id);
-        saveChoices();
+        saveChoices(`${recipe.title} saiu das escolhas.`);
         showChoices(choices);
       });
       row.append(input, remove);
@@ -238,7 +261,7 @@ function showChoices(entries, received = false) {
     list.replaceChildren(...shoppingList(entries, byId).map(item => element("li", amountText(item))));
   }
   updateShopping();
-  body.append(picked, element("h2", "O que comprar"), list);
+  body.append(picked);
   if (!received) {
     const whatsapp = element("button", "Enviar escolhas pelo WhatsApp", "primary");
     whatsapp.type = "button";
@@ -259,6 +282,9 @@ function showChoices(entries, received = false) {
     });
     body.append(whatsapp);
   }
+  const shopping = element("section", "", "shopping");
+  shopping.append(element("h2", "O que comprar"), list);
+  body.append(shopping);
 }
 
 function route() {
@@ -266,12 +292,15 @@ function route() {
   const [kind, id] = location.hash.slice(1).split("/");
   const dayKey = kind === "dia" ? id : kind === "SNACKS" ? "SNACKS" : today;
   const recipe = kind === "receita" ? byId.get(id) : undefined;
+  if (hasBrowsed && !catalog.hidden && (kind === "escolhas" || kind === "compras" || recipe)) browseScroll = window.scrollY;
+  if (kind === "escolhas") choicesLink.setAttribute("aria-current", "page");
+  else choicesLink.removeAttribute("aria-current");
   if (kind === "escolhas") showChoices(choices);
   else if (kind === "compras") showChoices(readChoices(id ?? "", byId), true);
   else if (recipe) showRecipe(recipe);
   else if (kind === "resultados") showDay(currentDay);
   else showDay(days.find(day => day[0] === dayKey) ?? days[0]);
-  window.scrollTo(0, 0);
+  window.scrollTo(0, kind === "resultados" ? browseScroll : 0);
 }
 
 for (const [key, label] of days) {
@@ -303,6 +332,7 @@ try {
   byId = new Map(recipes.map(recipe => [recipe.id, recipe]));
   try { choices = readChoices(localStorage.getItem(choiceKey) ?? "", byId); }
   catch (_) {}
+  refreshChoicesCount();
   loading.hidden = true;
   route();
 } catch (error) {
