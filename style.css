@@ -50,3 +50,8 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 .search-row input{width:100%;min-width:0;font:inherit;border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.65rem .85rem;min-height:44px}
 .search-row button[aria-pressed=true],.favorite-action[aria-pressed=true]{background:var(--wine);color:white;border-color:var(--wine)}
 #search-status{color:var(--muted);margin:.5rem 0 0}
+.choices-link{display:inline-flex;align-items:center;min-height:44px;color:var(--dark);padding:.35rem .55rem;font-weight:650}
+.recipe-text{grid-template-columns:1fr}
+.recipe-actions,.picked li{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.picked select{min-height:44px;font:inherit;border:1px solid var(--line);border-radius:.6rem;background:white;color:var(--ink);padding:.35rem .55rem}
+.picked a{color:var(--wine)}
