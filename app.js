@@ -250,7 +250,12 @@ function showChoices(entries, received = false) {
         ...[...entries].map(([id, count]) => `• ${byId.get(id).title} (${count} porções)`),
         "", "Abra a lista de ingredientes e quantidades:", url.href,
       ].join("\n");
-      location.href = "https://wa.me/?text=" + encodeURIComponent(message);
+      const withQuantities = [
+        message, "", "O que comprar:",
+        ...shoppingList(entries, byId).map(item => `• ${amountText(item)}`),
+      ].join("\n");
+      const fullText = encodeURIComponent(withQuantities);
+      location.href = "https://wa.me/?text=" + (fullText.length <= 4000 ? fullText : encodeURIComponent(message));
     });
     body.append(whatsapp);
   }
