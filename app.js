@@ -1,4 +1,4 @@
-import {readChoices, encodeChoices, shoppingList} from "./choices.mjs";
+import {DEFAULT_PEOPLE, MAX_PEOPLE, readChoices, encodeChoices, scaleAmount, shoppingList} from "./choices.mjs";
 
 const days = [
   ["MONDAY", "Segunda", "Massas"],
@@ -68,24 +68,38 @@ function card(recipe) {
   const text = element("div");
   text.append(element("strong", recipe.title), element("small", `Cerca de ${recipe.minutes} min`));
   link.append(text);
-  container.append(link, choiceButton(recipe, true));
+  container.append(link, choiceButton(recipe));
   return container;
 }
 
-function choiceButton(recipe, compact = false) {
-  const button = element("button", "", compact ? "card-choice" : "primary");
+const peopleText = count => count === 1 ? "1 pessoa" : `${count} pessoas`;
+
+function peopleSelector(people) {
+  const select = element("select", "", "people-select");
+  for (let count = 1; count <= MAX_PEOPLE; count++) {
+    const option = element("option", peopleText(count));
+    option.value = String(count);
+    select.append(option);
+  }
+  select.value = String(people);
+  return select;
+}
+
+function choiceButton(recipe, peopleInput) {
+  const quickChoice = !peopleInput;
+  const button = element("button", "", quickChoice ? "card-choice" : "primary");
   button.type = "button";
   function refresh() {
     const selected = choices.has(recipe.id);
-    button.textContent = selected ? "Retirar das escolhas" : compact ? "Escolher" : "Escolher este prato";
-    if (compact) {
+    button.textContent = selected ? "Retirar das escolhas" : quickChoice ? "Escolher" : "Escolher este prato";
+    if (quickChoice) {
       button.classList.toggle("is-chosen", selected);
       button.setAttribute("aria-label", `${button.textContent}: ${recipe.title}`);
     }
   }
   button.addEventListener("click", () => {
     const removed = choices.delete(recipe.id);
-    if (!removed) choices.set(recipe.id, recipe.servings ?? 4);
+    if (!removed) choices.set(recipe.id, peopleInput ? Number(peopleInput.value) : DEFAULT_PEOPLE);
     refresh();
     saveChoices(removed ? `${recipe.title} saiu das escolhas.` : `${recipe.title} entrou nas escolhas.`);
   });
@@ -148,7 +162,7 @@ function showRecipe(recipe) {
   title.tabIndex = -1;
   const head = element("div", "", "detail-head");
   const text = element("div");
-  text.append(title, element("p", `4 porções · cerca de ${recipe.minutes} min`, "meta"));
+  text.append(title, element("p", `Cerca de ${recipe.minutes} min`, "meta"));
   const favorite = element("button", "", "favorite-action");
   favorite.type = "button";
   function refreshFavorite() {
@@ -169,16 +183,32 @@ function showRecipe(recipe) {
     }
   });
   refreshFavorite();
+  const people = peopleSelector(choices.get(recipe.id) ?? DEFAULT_PEOPLE);
+  const label = element("label", "Pessoas", "people-label");
+  label.append(people);
   const actions = element("div", "", "recipe-actions");
-  actions.append(choiceButton(recipe), favorite);
+  actions.append(label, choiceButton(recipe, people), favorite);
   text.append(actions);
   head.append(text);
   if (recipe.photo) head.append(photo(recipe, `Imagem ilustrativa de ${recipe.title}`));
   const body = element("div", "", "detail-body");
   const ingredients = element("ul");
-  for (const item of recipe.ingredients) {
-    ingredients.append(element("li", `${number.format(item.amount)} ${item.unit} de ${item.name} (${item.household})`));
+  function updateIngredients() {
+    const count = Number(people.value);
+    ingredients.replaceChildren(...recipe.ingredients.map(item => {
+      const amount = scaleAmount(item.amount, count, recipe.servings);
+      const household = count === (recipe.servings ?? DEFAULT_PEOPLE) ? ` (${item.household})` : "";
+      return element("li", `${number.format(amount)} ${item.unit} de ${item.name}${household}`);
+    }));
   }
+  people.addEventListener("change", () => {
+    if (choices.has(recipe.id)) {
+      choices.set(recipe.id, Number(people.value));
+      saveChoices();
+    }
+    updateIngredients();
+  });
+  updateIngredients();
   const steps = element("ol");
   steps.append(...recipe.steps.map(step => element("li", step)));
   const alerts = element("aside", "", "alert");
@@ -221,23 +251,17 @@ function showChoices(entries, received = false) {
     return;
   }
   const picked = element("ul", "", "picked");
-  for (const [id, servings] of entries) {
+  for (const [id, people] of entries) {
     const recipe = byId.get(id);
     const row = element("li");
     const link = element("a", recipe.title);
     link.href = "#receita/" + id;
     row.append(link);
     if (received) {
-      row.append(element("span", ` · ${servings} porções`));
+      row.append(element("span", ` · ${peopleText(people)}`));
     } else {
-      const input = element("select");
-      input.setAttribute("aria-label", `Porções de ${recipe.title}`);
-      for (let count = 1; count <= 24; count++) {
-        const option = element("option", count === 1 ? "1 porção" : `${count} porções`);
-        option.value = String(count);
-        input.append(option);
-      }
-      input.value = String(servings);
+      const input = peopleSelector(people);
+      input.setAttribute("aria-label", `Pessoas para ${recipe.title}`);
       input.addEventListener("change", () => {
         choices.set(id, Number(input.value));
         saveChoices();
@@ -270,7 +294,7 @@ function showChoices(entries, received = false) {
       url.hash = "compras/" + encodeChoices(entries);
       const message = [
         "Minhas escolhas no Ipedro", "",
-        ...[...entries].map(([id, count]) => `• ${byId.get(id).title} (${count} porções)`),
+        ...[...entries].map(([id, count]) => `• ${byId.get(id).title} (${peopleText(count)})`),
         "", "Abra a lista de ingredientes e quantidades:", url.href,
       ].join("\n");
       const withQuantities = [

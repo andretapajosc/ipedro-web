@@ -60,5 +60,6 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 .shopping{margin-top:1.5rem}
 .recipe-text{grid-template-columns:1fr}
 .recipe-actions,.picked li{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
-.picked select{min-height:44px;font:inherit;border:1px solid var(--line);border-radius:.6rem;background:white;color:var(--ink);padding:.35rem .55rem}
+.people-label{display:inline-flex;align-items:center;gap:.45rem;font-weight:650}
+.people-select{min-height:48px;font:inherit;border:1px solid var(--line);border-radius:.6rem;background:white;color:var(--ink);padding:.35rem .55rem}
 .picked a{color:var(--wine)}
