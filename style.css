@@ -16,6 +16,8 @@ main,footer{max-width:72rem;margin:auto;padding:clamp(.85rem,3vw,2rem) 1rem}
 .hero{background:var(--wine);color:var(--cream);border-radius:1.4rem;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:clamp(.75rem,4vw,3rem);padding:clamp(1.2rem,5vw,4rem);overflow:hidden}
 .hero h1{font-size:clamp(2rem,6vw,4.65rem);letter-spacing:-.045em;margin-bottom:.8rem}
 .hero p{max-width:29rem;margin-bottom:0}
+#snacks-link{display:inline-flex;align-items:center;min-height:44px;margin-top:1rem;padding:.5rem .95rem;border-radius:999px;background:var(--cream);color:var(--dark);font-weight:650;text-decoration:none}
+#snacks-link:focus-visible{outline-color:var(--cream)}
 .hero img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:5px solid #f6e9cf;border-radius:50%;max-width:270px;justify-self:center}
 #days{display:flex;gap:.5rem;overflow:auto;padding:.85rem .15rem;scrollbar-width:thin}
 #days a{color:var(--dark);flex:none;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:.65rem .9rem;min-height:44px;font-weight:650}

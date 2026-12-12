@@ -264,25 +264,28 @@ function showChoices(entries, received = false) {
 function route() {
   if (!recipes.length) return;
   const [kind, id] = location.hash.slice(1).split("/");
+  const dayKey = kind === "dia" ? id : kind === "SNACKS" ? "SNACKS" : today;
   const recipe = kind === "receita" ? byId.get(id) : undefined;
   if (kind === "escolhas") showChoices(choices);
   else if (kind === "compras") showChoices(readChoices(id ?? "", byId), true);
   else if (recipe) showRecipe(recipe);
   else if (kind === "resultados") showDay(currentDay);
-  else showDay(days.find(day => day[0] === (kind === "dia" ? id : today)) ?? days[0]);
+  else showDay(days.find(day => day[0] === dayKey) ?? days[0]);
   window.scrollTo(0, 0);
 }
 
 for (const [key, label] of days) {
   const link = element("a", label);
   link.href = "#dia/" + key;
+  nav.append(link);
+}
+for (const link of [document.querySelector("#snacks-link"), ...nav.children]) {
   link.addEventListener("click", () => {
     search.value = "";
     onlyFavorites = false;
     favoritesFilter.setAttribute("aria-pressed", "false");
-    if (location.hash === link.hash && recipes.length) showDay(days.find(day => day[0] === key));
+    if (location.hash === link.hash) route();
   });
-  nav.append(link);
 }
 search.addEventListener("input", () => {
   if (recipes.length) showDay(currentDay);
