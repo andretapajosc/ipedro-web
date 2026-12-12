@@ -6411,7 +6411,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/torta-fria.jpg"
     },
     {
       "id": "massa-tres-pingos",
@@ -6467,7 +6468,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/massa-tres-pingos.jpg"
     },
     {
       "id": "pastel-carne-ovo",
@@ -6523,7 +6525,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/pastel-carne-ovo.jpg"
     },
     {
       "id": "pizza-alta",
@@ -6585,7 +6588,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/pizza-alta.jpg"
     },
     {
       "id": "pao-de-queijo",
@@ -6641,7 +6645,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/pao-de-queijo.jpg"
     },
     {
       "id": "misto-quente",
@@ -6685,7 +6690,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/misto-quente.jpg"
     },
     {
       "id": "tapioca-queijo-tomate",
@@ -6729,7 +6735,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/tapioca-queijo-tomate.jpg"
     },
     {
       "id": "crepioca-espinafre",
@@ -6785,7 +6792,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/crepioca-espinafre.jpg"
     },
     {
       "id": "cuscuz-ovo-queijo",
@@ -6841,7 +6849,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/cuscuz-ovo-queijo.jpg"
     },
     {
       "id": "bolinho-arroz-assado",
@@ -6897,7 +6906,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/bolinho-arroz-assado.jpg"
     },
     {
       "id": "bruschetta-tomate",
@@ -6953,7 +6963,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/bruschetta-tomate.jpg"
     },
     {
       "id": "sanduiche-natural-atum",
@@ -7009,7 +7020,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/sanduiche-natural-atum.jpg"
     },
     {
       "id": "wrap-frango-cenoura",
@@ -7071,7 +7083,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/wrap-frango-cenoura.jpg"
     },
     {
       "id": "mini-hamburguer-caseiro",
@@ -7133,7 +7146,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/mini-hamburguer-caseiro.jpg"
     },
     {
       "id": "esfiha-aberta-carne",
@@ -7201,7 +7215,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/esfiha-aberta-carne.jpg"
     },
     {
       "id": "empadinha-palmito",
@@ -7269,7 +7284,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/empadinha-palmito.jpg"
     },
     {
       "id": "quesadilla-feijao-queijo",
@@ -7325,7 +7341,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/quesadilla-feijao-queijo.jpg"
     },
     {
       "id": "muffin-milho-queijo",
@@ -7399,7 +7416,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/muffin-milho-queijo.jpg"
     },
     {
       "id": "panqueca-banana-aveia",
@@ -7455,7 +7473,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/panqueca-banana-aveia.jpg"
     },
     {
       "id": "bolo-laranja-iogurte",
@@ -7517,7 +7536,8 @@
       "day": "SNACKS",
       "side": false,
       "servings": 4,
-      "suggestions": []
+      "suggestions": [],
+      "photo": "photos/bolo-laranja-iogurte.jpg"
     }
   ]
 }
