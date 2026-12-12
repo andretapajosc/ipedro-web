@@ -6642,6 +6642,882 @@
       "side": false,
       "servings": 4,
       "suggestions": []
+    },
+    {
+      "id": "misto-quente",
+      "title": "Misto-quente na frigideira",
+      "minutes": 15,
+      "ingredients": [
+        {
+          "name": "Pão de forma",
+          "amount": 200,
+          "unit": "g",
+          "household": "8 fatias"
+        },
+        {
+          "name": "Presunto cozido",
+          "amount": 120,
+          "unit": "g",
+          "household": "4 fatias grossas"
+        },
+        {
+          "name": "Muçarela",
+          "amount": 120,
+          "unit": "g",
+          "household": "4 fatias grossas"
+        },
+        {
+          "name": "Manteiga",
+          "amount": 20,
+          "unit": "g",
+          "household": "4 colheres de chá"
+        }
+      ],
+      "steps": [
+        "Monte quatro sanduíches com presunto e muçarela.",
+        "Passe uma camada fina de manteiga no lado externo de cada fatia.",
+        "Doure em frigideira tampada, em fogo médio-baixo, por 2 a 3 minutos de cada lado, até o queijo derreter."
+      ],
+      "allergens": [
+        "Contém trigo e leite. Confira os rótulos do pão e do presunto para outros alergênicos."
+      ],
+      "safety": "Mantenha o presunto e a muçarela na geladeira até a montagem.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "tapioca-queijo-tomate",
+      "title": "Tapioca de queijo e tomate",
+      "minutes": 20,
+      "ingredients": [
+        {
+          "name": "Goma de tapioca hidratada",
+          "amount": 240,
+          "unit": "g",
+          "household": "cerca de 2 xícaras"
+        },
+        {
+          "name": "Muçarela",
+          "amount": 120,
+          "unit": "g",
+          "household": "1 xícara ralada"
+        },
+        {
+          "name": "Tomate",
+          "amount": 120,
+          "unit": "g",
+          "household": "1 unidade média"
+        },
+        {
+          "name": "Orégano seco",
+          "amount": 1,
+          "unit": "g",
+          "household": "1 colher de chá"
+        }
+      ],
+      "steps": [
+        "Seque as fatias de tomate com papel-toalha. Peneire a goma.",
+        "Espalhe um quarto da goma em frigideira antiaderente em fogo médio e aqueça até os grãos se unirem.",
+        "Cubra com queijo, tomate e orégano. Dobre, aqueça até o queijo derreter e repita com a goma restante."
+      ],
+      "allergens": [
+        "Contém leite. Confira a embalagem da goma para traços de outros alergênicos."
+      ],
+      "safety": "Lave o tomate em água corrente antes de cortar.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "crepioca-espinafre",
+      "title": "Crepioca de espinafre e ricota",
+      "minutes": 25,
+      "ingredients": [
+        {
+          "name": "Ovo",
+          "amount": 200,
+          "unit": "g",
+          "household": "4 unidades"
+        },
+        {
+          "name": "Goma de tapioca hidratada",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de 8 colheres de sopa"
+        },
+        {
+          "name": "Ricota",
+          "amount": 160,
+          "unit": "g",
+          "household": "1 xícara esfarelada"
+        },
+        {
+          "name": "Espinafre",
+          "amount": 80,
+          "unit": "g",
+          "household": "cerca de 3 xícaras de folhas"
+        },
+        {
+          "name": "Azeite",
+          "amount": 10,
+          "unit": "ml",
+          "household": "2 colheres de chá"
+        },
+        {
+          "name": "Sal",
+          "amount": 2,
+          "unit": "g",
+          "household": "⅓ colher de chá"
+        }
+      ],
+      "steps": [
+        "Refogue o espinafre em metade do azeite até murchar. Escorra, pique e misture com a ricota.",
+        "Bata os ovos com a goma e o sal. Divida em quatro porções.",
+        "Unte a frigideira com o azeite restante. Cozinhe cada disco dos dois lados até firmar e recheie com a ricota."
+      ],
+      "allergens": [
+        "Contém ovo e leite."
+      ],
+      "safety": "Cozinhe os discos até que a massa com ovo esteja firme por completo.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "cuscuz-ovo-queijo",
+      "title": "Cuscuz de milho com ovo e queijo coalho",
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Flocão de milho",
+          "amount": 240,
+          "unit": "g",
+          "household": "cerca de 2 xícaras"
+        },
+        {
+          "name": "Água",
+          "amount": 180,
+          "unit": "ml",
+          "household": "¾ xícara"
+        },
+        {
+          "name": "Sal",
+          "amount": 3,
+          "unit": "g",
+          "household": "½ colher de chá"
+        },
+        {
+          "name": "Ovo",
+          "amount": 200,
+          "unit": "g",
+          "household": "4 unidades"
+        },
+        {
+          "name": "Queijo coalho",
+          "amount": 120,
+          "unit": "g",
+          "household": "4 fatias"
+        },
+        {
+          "name": "Manteiga",
+          "amount": 20,
+          "unit": "g",
+          "household": "4 colheres de chá"
+        }
+      ],
+      "steps": [
+        "Misture o flocão com o sal e a água. Deixe hidratar por 10 minutos.",
+        "Cozinhe o flocão hidratado na cuscuzeira por cerca de 10 minutos depois que começar a sair vapor.",
+        "Doure o queijo em frigideira, depois mexa os ovos na manteiga até firmarem. Sirva por cima do cuscuz."
+      ],
+      "allergens": [
+        "Contém leite e ovo."
+      ],
+      "safety": "Mantenha o cuscuz quente até servir e cozinhe os ovos até firmarem.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "bolinho-arroz-assado",
+      "title": "Bolinho de arroz assado",
+      "minutes": 35,
+      "ingredients": [
+        {
+          "name": "Arroz cozido",
+          "amount": 320,
+          "unit": "g",
+          "household": "2 xícaras"
+        },
+        {
+          "name": "Ovo",
+          "amount": 100,
+          "unit": "g",
+          "household": "2 unidades"
+        },
+        {
+          "name": "Farinha de trigo",
+          "amount": 45,
+          "unit": "g",
+          "household": "⅓ xícara"
+        },
+        {
+          "name": "Queijo parmesão ralado",
+          "amount": 40,
+          "unit": "g",
+          "household": "½ xícara"
+        },
+        {
+          "name": "Cebolinha",
+          "amount": 12,
+          "unit": "g",
+          "household": "¼ xícara picada"
+        },
+        {
+          "name": "Azeite",
+          "amount": 10,
+          "unit": "ml",
+          "household": "2 colheres de chá"
+        }
+      ],
+      "steps": [
+        "Misture o arroz com os ovos, a farinha, o parmesão e a cebolinha.",
+        "Modele doze bolinhos pequenos com duas colheres e coloque em assadeira untada com azeite.",
+        "Asse a 200 °C por 20 a 25 minutos e vire na metade do tempo."
+      ],
+      "allergens": [
+        "Contém trigo, ovo e leite."
+      ],
+      "safety": "Use arroz resfriado rapidamente e guardado na geladeira após o preparo. Asse até os bolinhos ficarem bem quentes no centro.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "bruschetta-tomate",
+      "title": "Bruschetta de tomate e manjericão",
+      "minutes": 20,
+      "ingredients": [
+        {
+          "name": "Pão italiano",
+          "amount": 240,
+          "unit": "g",
+          "household": "8 fatias"
+        },
+        {
+          "name": "Tomate",
+          "amount": 300,
+          "unit": "g",
+          "household": "2 unidades grandes"
+        },
+        {
+          "name": "Alho",
+          "amount": 5,
+          "unit": "g",
+          "household": "1 dente"
+        },
+        {
+          "name": "Azeite",
+          "amount": 30,
+          "unit": "ml",
+          "household": "2 colheres de sopa"
+        },
+        {
+          "name": "Manjericão",
+          "amount": 8,
+          "unit": "g",
+          "household": "¼ xícara de folhas soltas"
+        },
+        {
+          "name": "Sal",
+          "amount": 2,
+          "unit": "g",
+          "household": "⅓ colher de chá"
+        }
+      ],
+      "steps": [
+        "Corte os tomates em cubos, retire o excesso de líquido e misture com manjericão rasgado, azeite e sal.",
+        "Toste as fatias de pão no forno a 200 °C por cerca de 8 minutos.",
+        "Esfregue o alho cortado no pão e distribua os tomates logo antes de servir."
+      ],
+      "allergens": [
+        "Contém trigo. Confira o pão para outros alergênicos."
+      ],
+      "safety": "Lave os tomates e higienize o manjericão antes do preparo.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "sanduiche-natural-atum",
+      "title": "Sanduíche natural de atum",
+      "minutes": 15,
+      "ingredients": [
+        {
+          "name": "Pão de forma",
+          "amount": 200,
+          "unit": "g",
+          "household": "8 fatias"
+        },
+        {
+          "name": "Atum em lata escorrido",
+          "amount": 240,
+          "unit": "g",
+          "household": "cerca de 2 latas escorridas"
+        },
+        {
+          "name": "Maionese industrializada",
+          "amount": 60,
+          "unit": "g",
+          "household": "4 colheres de sopa"
+        },
+        {
+          "name": "Cenoura",
+          "amount": 80,
+          "unit": "g",
+          "household": "1 unidade pequena"
+        },
+        {
+          "name": "Alface",
+          "amount": 40,
+          "unit": "g",
+          "household": "4 folhas grandes"
+        },
+        {
+          "name": "Suco de limão",
+          "amount": 15,
+          "unit": "ml",
+          "household": "1 colher de sopa"
+        }
+      ],
+      "steps": [
+        "Escorra e desfaça o atum com um garfo. Misture com a cenoura ralada, a maionese e o limão.",
+        "Seque as folhas de alface e coloque uma em cada sanduíche.",
+        "Distribua o recheio entre as fatias de pão e sirva frio."
+      ],
+      "allergens": [
+        "Contém trigo, peixe e ovo. Confira os rótulos do pão e da maionese para outros alergênicos."
+      ],
+      "safety": "Use lata íntegra. Higienize a alface e mantenha os sanduíches a até 5 °C até servir.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "wrap-frango-cenoura",
+      "title": "Wrap de frango com cenoura",
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Tortilha de trigo",
+          "amount": 200,
+          "unit": "g",
+          "household": "4 discos"
+        },
+        {
+          "name": "Peito de frango",
+          "amount": 320,
+          "unit": "g",
+          "household": "2 filés pequenos"
+        },
+        {
+          "name": "Cenoura",
+          "amount": 100,
+          "unit": "g",
+          "household": "1 unidade pequena"
+        },
+        {
+          "name": "Iogurte natural",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de ½ xícara"
+        },
+        {
+          "name": "Alface",
+          "amount": 40,
+          "unit": "g",
+          "household": "4 folhas grandes"
+        },
+        {
+          "name": "Azeite",
+          "amount": 15,
+          "unit": "ml",
+          "household": "1 colher de sopa"
+        },
+        {
+          "name": "Sal",
+          "amount": 2,
+          "unit": "g",
+          "household": "⅓ colher de chá"
+        }
+      ],
+      "steps": [
+        "Tempere o frango com sal, doure no azeite e cozinhe até atingir 74 °C no centro. Corte em tiras.",
+        "Aqueça levemente as tortilhas e espalhe o iogurte. Acrescente alface higienizada, cenoura ralada e frango.",
+        "Dobre as laterais e enrole, mantendo o recheio no centro."
+      ],
+      "allergens": [
+        "Contém trigo e leite. Confira a embalagem da tortilha para outros alergênicos."
+      ],
+      "safety": "Use uma tábua limpa para as hortaliças, separada daquela usada para o frango cru.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "mini-hamburguer-caseiro",
+      "title": "Mini-hambúrguer caseiro",
+      "minutes": 30,
+      "ingredients": [
+        {
+          "name": "Carne bovina moída",
+          "amount": 320,
+          "unit": "g",
+          "household": "cerca de 2 xícaras"
+        },
+        {
+          "name": "Pão de mini-hambúrguer",
+          "amount": 160,
+          "unit": "g",
+          "household": "4 unidades"
+        },
+        {
+          "name": "Muçarela",
+          "amount": 80,
+          "unit": "g",
+          "household": "4 fatias finas"
+        },
+        {
+          "name": "Tomate",
+          "amount": 120,
+          "unit": "g",
+          "household": "1 unidade média"
+        },
+        {
+          "name": "Alface",
+          "amount": 40,
+          "unit": "g",
+          "household": "4 folhas grandes"
+        },
+        {
+          "name": "Óleo vegetal",
+          "amount": 10,
+          "unit": "ml",
+          "household": "2 colheres de chá"
+        },
+        {
+          "name": "Sal",
+          "amount": 3,
+          "unit": "g",
+          "household": "½ colher de chá"
+        }
+      ],
+      "steps": [
+        "Divida a carne em quatro discos e tempere as superfícies com sal.",
+        "Grelhe em frigideira untada até o centro atingir 71 °C. Cubra cada disco com queijo no fim do cozimento.",
+        "Monte nos pães com tomate fatiado e alface higienizada."
+      ],
+      "allergens": [
+        "Contém trigo e leite. Confira o pão para ovo, soja e gergelim."
+      ],
+      "safety": "Use um prato limpo para os hambúrgueres prontos e evite reaproveitar utensílios que tocaram a carne crua sem lavá-los.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "esfiha-aberta-carne",
+      "title": "Esfiha aberta de carne",
+      "minutes": 80,
+      "ingredients": [
+        {
+          "name": "Farinha de trigo",
+          "amount": 250,
+          "unit": "g",
+          "household": "cerca de 2 xícaras"
+        },
+        {
+          "name": "Água",
+          "amount": 150,
+          "unit": "ml",
+          "household": "½ xícara mais 2 colheres de sopa"
+        },
+        {
+          "name": "Fermento biológico seco",
+          "amount": 5,
+          "unit": "g",
+          "household": "1 colher de chá cheia"
+        },
+        {
+          "name": "Azeite",
+          "amount": 20,
+          "unit": "ml",
+          "household": "4 colheres de chá"
+        },
+        {
+          "name": "Carne bovina moída",
+          "amount": 240,
+          "unit": "g",
+          "household": "cerca de 1½ xícara"
+        },
+        {
+          "name": "Cebola",
+          "amount": 60,
+          "unit": "g",
+          "household": "½ unidade média"
+        },
+        {
+          "name": "Tomate",
+          "amount": 120,
+          "unit": "g",
+          "household": "1 unidade média"
+        },
+        {
+          "name": "Sal",
+          "amount": 5,
+          "unit": "g",
+          "household": "1 colher de chá"
+        }
+      ],
+      "steps": [
+        "Misture a farinha, a água, o fermento, metade do azeite e parte do sal. Sove por 5 minutos e deixe crescer coberta por cerca de 35 minutos.",
+        "Refogue a cebola no azeite restante. Adicione a carne e o sal que sobrou, cozinhe até a carne atingir 71 °C e junte o tomate picado sem sementes. Cozinhe até secar o excesso de líquido.",
+        "Divida a massa em oito discos, deixando as bordas mais altas. Recheie e asse a 220 °C por 12 a 16 minutos, até dourar."
+      ],
+      "allergens": [
+        "Contém trigo."
+      ],
+      "safety": "Use utensílios limpos para rechear as esfihas e confirme que a massa está assada no centro.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "empadinha-palmito",
+      "title": "Empadinha de palmito",
+      "minutes": 60,
+      "ingredients": [
+        {
+          "name": "Farinha de trigo",
+          "amount": 180,
+          "unit": "g",
+          "household": "1½ xícara"
+        },
+        {
+          "name": "Manteiga",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de 7 colheres de sopa"
+        },
+        {
+          "name": "Ovo",
+          "amount": 50,
+          "unit": "g",
+          "household": "1 unidade"
+        },
+        {
+          "name": "Palmito em conserva escorrido",
+          "amount": 200,
+          "unit": "g",
+          "household": "cerca de 1½ xícara picada"
+        },
+        {
+          "name": "Cebola",
+          "amount": 60,
+          "unit": "g",
+          "household": "½ unidade média"
+        },
+        {
+          "name": "Leite",
+          "amount": 100,
+          "unit": "ml",
+          "household": "6 colheres de sopa mais 2 de chá"
+        },
+        {
+          "name": "Azeite",
+          "amount": 10,
+          "unit": "ml",
+          "household": "2 colheres de chá"
+        },
+        {
+          "name": "Sal",
+          "amount": 3,
+          "unit": "g",
+          "household": "½ colher de chá"
+        }
+      ],
+      "steps": [
+        "Reserve uma colher de sopa de farinha para o recheio. Misture o restante com a manteiga fria e parte do sal até formar farofa. Junte o ovo e leve a massa à geladeira por 20 minutos.",
+        "Refogue a cebola no azeite. Junte a farinha reservada e depois o leite, aos poucos, mexendo até engrossar. Acrescente o palmito picado e o sal restante. Deixe o recheio amornar.",
+        "Forre oito forminhas pequenas com massa, recheie e cubra com discos de massa. Faça um furo em cada tampa e asse a 190 °C por 25 a 30 minutos."
+      ],
+      "allergens": [
+        "Contém trigo, leite e ovo."
+      ],
+      "safety": "Use palmito de procedência conhecida, em embalagem íntegra e dentro da validade.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "quesadilla-feijao-queijo",
+      "title": "Quesadilla de feijão e queijo",
+      "minutes": 25,
+      "ingredients": [
+        {
+          "name": "Tortilha de trigo",
+          "amount": 200,
+          "unit": "g",
+          "household": "4 discos"
+        },
+        {
+          "name": "Feijão-preto cozido escorrido",
+          "amount": 240,
+          "unit": "g",
+          "household": "cerca de 1½ xícara"
+        },
+        {
+          "name": "Muçarela",
+          "amount": 140,
+          "unit": "g",
+          "household": "cerca de 1¼ xícara ralada"
+        },
+        {
+          "name": "Cebola",
+          "amount": 60,
+          "unit": "g",
+          "household": "½ unidade média"
+        },
+        {
+          "name": "Azeite",
+          "amount": 15,
+          "unit": "ml",
+          "household": "1 colher de sopa"
+        },
+        {
+          "name": "Cominho em pó",
+          "amount": 2,
+          "unit": "g",
+          "household": "1 colher de chá rasa"
+        }
+      ],
+      "steps": [
+        "Refogue a cebola picada no azeite. Junte o feijão e o cominho e amasse parte dos grãos.",
+        "Distribua o feijão e a muçarela na metade de cada tortilha e dobre.",
+        "Doure na frigideira por 2 a 3 minutos de cada lado. Corte em triângulos depois que o queijo derreter."
+      ],
+      "allergens": [
+        "Contém trigo e leite. Confira a embalagem da tortilha para outros alergênicos."
+      ],
+      "safety": "Se usar feijão preparado com antecedência, mantenha-o refrigerado até o preparo e aqueça bem o recheio.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "muffin-milho-queijo",
+      "title": "Muffin salgado de milho e queijo",
+      "minutes": 40,
+      "ingredients": [
+        {
+          "name": "Farinha de trigo",
+          "amount": 120,
+          "unit": "g",
+          "household": "1 xícara"
+        },
+        {
+          "name": "Fubá mimoso",
+          "amount": 80,
+          "unit": "g",
+          "household": "½ xícara"
+        },
+        {
+          "name": "Leite",
+          "amount": 180,
+          "unit": "ml",
+          "household": "¾ xícara"
+        },
+        {
+          "name": "Ovo",
+          "amount": 100,
+          "unit": "g",
+          "household": "2 unidades"
+        },
+        {
+          "name": "Óleo vegetal",
+          "amount": 45,
+          "unit": "ml",
+          "household": "3 colheres de sopa"
+        },
+        {
+          "name": "Milho verde escorrido",
+          "amount": 80,
+          "unit": "g",
+          "household": "½ xícara"
+        },
+        {
+          "name": "Muçarela",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de ¾ xícara ralada"
+        },
+        {
+          "name": "Fermento químico em pó",
+          "amount": 10,
+          "unit": "g",
+          "household": "2½ colheres de chá"
+        },
+        {
+          "name": "Sal",
+          "amount": 3,
+          "unit": "g",
+          "household": "½ colher de chá"
+        }
+      ],
+      "steps": [
+        "Bata os ovos, o leite e o óleo. Adicione a farinha, o fubá e o sal e misture apenas até incorporar.",
+        "Junte o milho, a muçarela e o fermento. Distribua em oito forminhas untadas ou forradas.",
+        "Asse a 190 °C por 22 a 26 minutos, até dourar e o palito sair sem massa crua."
+      ],
+      "allergens": [
+        "Contém trigo, leite e ovo."
+      ],
+      "safety": "Asse completamente antes de consumir a massa com ovo e farinha.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "panqueca-banana-aveia",
+      "title": "Panqueca de banana e aveia",
+      "minutes": 20,
+      "ingredients": [
+        {
+          "name": "Banana madura",
+          "amount": 240,
+          "unit": "g",
+          "household": "2 unidades grandes sem casca"
+        },
+        {
+          "name": "Ovo",
+          "amount": 100,
+          "unit": "g",
+          "household": "2 unidades"
+        },
+        {
+          "name": "Aveia em flocos finos",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de 1 xícara"
+        },
+        {
+          "name": "Leite",
+          "amount": 60,
+          "unit": "ml",
+          "household": "¼ xícara"
+        },
+        {
+          "name": "Canela em pó",
+          "amount": 2,
+          "unit": "g",
+          "household": "¾ colher de chá"
+        },
+        {
+          "name": "Óleo vegetal",
+          "amount": 10,
+          "unit": "ml",
+          "household": "2 colheres de chá"
+        }
+      ],
+      "steps": [
+        "Amasse as bananas e misture com os ovos, a aveia, o leite e a canela. Deixe repousar por 5 minutos.",
+        "Unte a frigideira e distribua pequenas porções da massa.",
+        "Cozinhe em fogo médio-baixo. Vire quando a borda firmar e cozinhe o outro lado até o centro ficar firme."
+      ],
+      "allergens": [
+        "Contém ovo, leite e aveia. Confira o rótulo da aveia quanto à presença de glúten."
+      ],
+      "safety": "Faça discos pequenos para que cozinhem por inteiro antes que a superfície escureça.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
+    },
+    {
+      "id": "bolo-laranja-iogurte",
+      "title": "Bolo de laranja com iogurte",
+      "minutes": 45,
+      "ingredients": [
+        {
+          "name": "Farinha de trigo",
+          "amount": 150,
+          "unit": "g",
+          "household": "1¼ xícara"
+        },
+        {
+          "name": "Açúcar",
+          "amount": 90,
+          "unit": "g",
+          "household": "cerca de ½ xícara"
+        },
+        {
+          "name": "Ovo",
+          "amount": 100,
+          "unit": "g",
+          "household": "2 unidades"
+        },
+        {
+          "name": "Iogurte natural",
+          "amount": 100,
+          "unit": "g",
+          "household": "cerca de ½ xícara"
+        },
+        {
+          "name": "Laranja",
+          "amount": 180,
+          "unit": "g",
+          "household": "1 unidade média para suco e raspas"
+        },
+        {
+          "name": "Óleo vegetal",
+          "amount": 40,
+          "unit": "ml",
+          "household": "2 colheres de sopa mais 2 de chá"
+        },
+        {
+          "name": "Fermento químico em pó",
+          "amount": 8,
+          "unit": "g",
+          "household": "2 colheres de chá"
+        }
+      ],
+      "steps": [
+        "Raspe só a parte colorida da casca da laranja e esprema cerca de 60 ml de suco. Bata os ovos com o açúcar, depois junte o iogurte, o suco, as raspas e o óleo.",
+        "Incorpore a farinha e, por último, o fermento. Despeje em forma pequena untada.",
+        "Asse a 180 °C por 28 a 35 minutos, até o palito sair limpo. Espere amornar antes de cortar."
+      ],
+      "allergens": [
+        "Contém trigo, leite e ovo."
+      ],
+      "safety": "Lave a laranja antes de raspar e evite provar a massa crua.",
+      "day": "SNACKS",
+      "side": false,
+      "servings": 4,
+      "suggestions": []
     }
   ]
 }
